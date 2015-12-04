@@ -41,7 +41,7 @@ Il est une bonne idée de faire un paiement initial qui est un peu plus de l'exi
 
 ## Garder en tete
 
-1. Les codes promotionnels sont généralement limités à un par client, et sont souvent seules pour de nouveaux annonceurs. La plupart des offres exigent comptes Affilié répondre à certains critères avant que le crédit est appliqué. Vérifiez les termes qui sont venus avec votre code promotionnel pour [vos annonces en generale](http://dlalaonline.com/) au sujet de votre offre.
+1. Les codes promotionnels sont généralement limités à un par client, et sont souvent seules pour de nouveaux annonceurs. La plupart des offres exigent comptes Affilié répondre à certains critères avant que le crédit est appliqué. Vérifiez les termes qui sont venus avec votre code promotionnel au sujet de votre offre.
 
 2. Pour les offres comme "dépenser 25 €, obtenez 50 €," nous comptons seulement le montant que vous dépensez après la saisie du code. Si vous avez passé 25 € avant d'entrer dans le code, ce montant ne sera pas pris en compte pour votre offre.
 
