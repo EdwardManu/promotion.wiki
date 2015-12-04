@@ -6,7 +6,7 @@
 
 3. La plupart des offres vous obliger à répondre à certains critères avant le crédit apparaîtra dans votre compte, et ils sont généralement de nouveaux annonceurs avec de nouveaux comptes.
  
-4. Vous pouvez entrer le code promotionnel dans votre compte sur la page de gestion des  [codes promotionnels](https://fr.wikipedia.org/wiki/Coupon_de_r%C3%A9duction), que vous pouvez trouver en cliquant sur l'icône d'engrenage et en choisissant la facturation.
+3. Si vous souhaitez modifier vos paramètres de paiement, par exemple de paiements manuels aux [paiements automatiques](https://www.service-public.fr/professionnels-entreprises/vosdroits/F23208), assurez-vous que vous utilisez d'abord votre crédit. Le crédit non utilisé ne peut être reporté lorsque vous passez votre réglage de paiement.
 
 ### Example
 De temps en temps, nous pourrions avoir une offre de lancement comme "dépenser 25 €, obtenez 50 €." Afin d'obtenir le crédit de 50 €, vous devrez entrer le code promo dans les 14 jours de la création de votre compte et puis obtenir au moins 25 € de clics sur votre compte après la saisie du code. Après avoir passé 25 €, vous verrez alors le crédit de 50 € apparaît dans votre compte dans les 5 jours.
@@ -22,6 +22,8 @@ Pour voir comment vous êtes proche de gagner votre crédit, visitez la page de 
 
 
 ### Comment les codes de promotion travailler avec différents paramètres de paiement
+
+Vous pouvez entrer le code promotionnel dans votre compte sur la page de gestion des  [codes promotionnels](https://fr.wikipedia.org/wiki/Coupon_de_r%C3%A9duction), que vous pouvez trouver en cliquant sur l'icône d'engrenage et en choisissant la facturation.
 
 Vous pouvez payer vos coûts Affilié manuellement (paiements manuels ou en [cadeau de voyage](http://www.promotion-voyage.fr/)), automatiquement (paiements automatiques), ou avoir une ligne de crédit (facturation mensuelle). Le réglage que vous utilisez affecte la façon dont votre code promotionnel va fonctionner. Voici ce que vous devez savoir:
 
@@ -39,11 +41,9 @@ Il est une bonne idée de faire un paiement initial qui est un peu plus de l'exi
 
 ## Garder en tete
 
-1. Les codes promotionnels sont généralement limités à un par client, et sont souvent seules pour de nouveaux annonceurs. La plupart des offres exigent comptes Affilié répondre à certains critères avant que le crédit est appliqué. Vérifiez les termes qui sont venus avec votre code promotionnel pour plus de détails au sujet de votre offre.
+1. Les codes promotionnels sont généralement limités à un par client, et sont souvent seules pour de nouveaux annonceurs. La plupart des offres exigent comptes Affilié répondre à certains critères avant que le crédit est appliqué. Vérifiez les termes qui sont venus avec votre code promotionnel pour [vos annonces en generale](http://dlalaonline.com/) au sujet de votre offre.
 
 2. Pour les offres comme "dépenser 25 €, obtenez 50 €," nous comptons seulement le montant que vous dépensez après la saisie du code. Si vous avez passé 25 € avant d'entrer dans le code, ce montant ne sera pas pris en compte pour votre offre.
-
-3. Si vous souhaitez modifier vos paramètres de paiement, par exemple de paiements manuels aux [paiements automatiques](https://www.service-public.fr/professionnels-entreprises/vosdroits/F23208), assurez-vous que vous utilisez d'abord votre crédit. Le crédit non utilisé ne peut être reporté lorsque vous passez votre réglage de paiement.
 
 4. le crédit promotionnel est bon pour la publicité uniquement. Si vous annulez votre compte avant de passer la totalité du crédit, le solde ne peut pas être remboursé.
 
